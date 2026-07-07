@@ -1,0 +1,69 @@
+export interface Kana {
+  kana: string;
+  romaji: string;
+  group: 'basic' | 'dakuten' | 'yoon';
+}
+
+export const HIRAGANA: Kana[] = [
+  // Basic
+  { kana: 'あ', romaji: 'a', group: 'basic' }, { kana: 'い', romaji: 'i', group: 'basic' }, { kana: 'う', romaji: 'u', group: 'basic' }, { kana: 'え', romaji: 'e', group: 'basic' }, { kana: 'お', romaji: 'o', group: 'basic' },
+  { kana: 'か', romaji: 'ka', group: 'basic' }, { kana: 'き', romaji: 'ki', group: 'basic' }, { kana: 'く', romaji: 'ku', group: 'basic' }, { kana: 'け', romaji: 'ke', group: 'basic' }, { kana: 'こ', romaji: 'ko', group: 'basic' },
+  { kana: 'さ', romaji: 'sa', group: 'basic' }, { kana: 'し', romaji: 'shi', group: 'basic' }, { kana: 'す', romaji: 'su', group: 'basic' }, { kana: 'せ', romaji: 'se', group: 'basic' }, { kana: 'そ', romaji: 'so', group: 'basic' },
+  { kana: 'た', romaji: 'ta', group: 'basic' }, { kana: 'ち', romaji: 'chi', group: 'basic' }, { kana: 'つ', romaji: 'tsu', group: 'basic' }, { kana: 'て', romaji: 'te', group: 'basic' }, { kana: 'と', romaji: 'to', group: 'basic' },
+  { kana: 'な', romaji: 'na', group: 'basic' }, { kana: 'に', romaji: 'ni', group: 'basic' }, { kana: 'ぬ', romaji: 'nu', group: 'basic' }, { kana: 'ね', romaji: 'ne', group: 'basic' }, { kana: 'の', romaji: 'no', group: 'basic' },
+  { kana: 'は', romaji: 'ha', group: 'basic' }, { kana: 'ひ', romaji: 'hi', group: 'basic' }, { kana: 'ふ', romaji: 'fu', group: 'basic' }, { kana: 'へ', romaji: 'he', group: 'basic' }, { kana: 'ほ', romaji: 'ho', group: 'basic' },
+  { kana: 'ま', romaji: 'ma', group: 'basic' }, { kana: 'み', romaji: 'mi', group: 'basic' }, { kana: 'む', romaji: 'mu', group: 'basic' }, { kana: 'め', romaji: 'me', group: 'basic' }, { kana: 'も', romaji: 'mo', group: 'basic' },
+  { kana: 'や', romaji: 'ya', group: 'basic' }, { kana: 'ゆ', romaji: 'yu', group: 'basic' }, { kana: 'よ', romaji: 'yo', group: 'basic' },
+  { kana: 'ら', romaji: 'ra', group: 'basic' }, { kana: 'り', romaji: 'ri', group: 'basic' }, { kana: 'る', romaji: 'ru', group: 'basic' }, { kana: 'れ', romaji: 're', group: 'basic' }, { kana: 'ろ', romaji: 'ro', group: 'basic' },
+  { kana: 'わ', romaji: 'wa', group: 'basic' }, { kana: 'を', romaji: 'wo', group: 'basic' }, { kana: 'ん', romaji: 'n', group: 'basic' },
+  // Dakuten & Handakuten
+  { kana: 'が', romaji: 'ga', group: 'dakuten' }, { kana: 'ぎ', romaji: 'gi', group: 'dakuten' }, { kana: 'ぐ', romaji: 'gu', group: 'dakuten' }, { kana: 'げ', romaji: 'ge', group: 'dakuten' }, { kana: 'ご', romaji: 'go', group: 'dakuten' },
+  { kana: 'ざ', romaji: 'za', group: 'dakuten' }, { kana: 'じ', romaji: 'ji', group: 'dakuten' }, { kana: 'ず', romaji: 'zu', group: 'dakuten' }, { kana: 'ぜ', romaji: 'ze', group: 'dakuten' }, { kana: 'ぞ', romaji: 'zo', group: 'dakuten' },
+  { kana: 'だ', romaji: 'da', group: 'dakuten' }, { kana: 'ぢ', romaji: 'ji', group: 'dakuten' }, { kana: 'づ', romaji: 'zu', group: 'dakuten' }, { kana: 'で', romaji: 'de', group: 'dakuten' }, { kana: 'ど', romaji: 'do', group: 'dakuten' },
+  { kana: 'ば', romaji: 'ba', group: 'dakuten' }, { kana: 'び', romaji: 'bi', group: 'dakuten' }, { kana: 'ぶ', romaji: 'bu', group: 'dakuten' }, { kana: 'べ', romaji: 'be', group: 'dakuten' }, { kana: 'ぼ', romaji: 'bo', group: 'dakuten' },
+  { kana: 'ぱ', romaji: 'pa', group: 'dakuten' }, { kana: 'ぴ', romaji: 'pi', group: 'dakuten' }, { kana: 'ぷ', romaji: 'pu', group: 'dakuten' }, { kana: 'ぺ', romaji: 'pe', group: 'dakuten' }, { kana: 'ぽ', romaji: 'po', group: 'dakuten' },
+  // Yoon
+  { kana: 'きゃ', romaji: 'kya', group: 'yoon' }, { kana: 'きゅ', romaji: 'kyu', group: 'yoon' }, { kana: 'きょ', romaji: 'kyo', group: 'yoon' },
+  { kana: 'しゃ', romaji: 'sha', group: 'yoon' }, { kana: 'しゅ', romaji: 'shu', group: 'yoon' }, { kana: 'しょ', romaji: 'sho', group: 'yoon' },
+  { kana: 'ちゃ', romaji: 'cha', group: 'yoon' }, { kana: 'ちゅ', romaji: 'chu', group: 'yoon' }, { kana: 'ちょ', romaji: 'cho', group: 'yoon' },
+  { kana: 'にゃ', romaji: 'nya', group: 'yoon' }, { kana: 'にゅ', romaji: 'nyu', group: 'yoon' }, { kana: 'にょ', romaji: 'nyo', group: 'yoon' },
+  { kana: 'ひゃ', romaji: 'hya', group: 'yoon' }, { kana: 'ひゅ', romaji: 'hyu', group: 'yoon' }, { kana: 'ひょ', romaji: 'hyo', group: 'yoon' },
+  { kana: 'みゃ', romaji: 'mya', group: 'yoon' }, { kana: 'みゅ', romaji: 'myu', group: 'yoon' }, { kana: 'みょ', romaji: 'myo', group: 'yoon' },
+  { kana: 'りゃ', romaji: 'rya', group: 'yoon' }, { kana: 'りゅ', romaji: 'ryu', group: 'yoon' }, { kana: 'りょ', romaji: 'ryo', group: 'yoon' },
+  { kana: 'ぎゃ', romaji: 'gya', group: 'yoon' }, { kana: 'ぎゅ', romaji: 'gyu', group: 'yoon' }, { kana: 'ぎょ', romaji: 'gyo', group: 'yoon' },
+  { kana: 'じゃ', romaji: 'ja', group: 'yoon' }, { kana: 'じゅ', romaji: 'ju', group: 'yoon' }, { kana: 'じょ', romaji: 'jo', group: 'yoon' },
+  { kana: 'びゃ', romaji: 'bya', group: 'yoon' }, { kana: 'びゅ', romaji: 'byu', group: 'yoon' }, { kana: 'びょ', romaji: 'byo', group: 'yoon' },
+  { kana: 'ぴゃ', romaji: 'pya', group: 'yoon' }, { kana: 'ぴゅ', romaji: 'pyu', group: 'yoon' }, { kana: 'ぴょ', romaji: 'pyo', group: 'yoon' },
+];
+
+export const KATAKANA: Kana[] = [
+  // Basic
+  { kana: 'ア', romaji: 'a', group: 'basic' }, { kana: 'イ', romaji: 'i', group: 'basic' }, { kana: 'ウ', romaji: 'u', group: 'basic' }, { kana: 'エ', romaji: 'e', group: 'basic' }, { kana: 'オ', romaji: 'o', group: 'basic' },
+  { kana: 'カ', romaji: 'ka', group: 'basic' }, { kana: 'キ', romaji: 'ki', group: 'basic' }, { kana: 'ク', romaji: 'ku', group: 'basic' }, { kana: 'ケ', romaji: 'ke', group: 'basic' }, { kana: 'コ', romaji: 'ko', group: 'basic' },
+  { kana: 'サ', romaji: 'sa', group: 'basic' }, { kana: 'シ', romaji: 'shi', group: 'basic' }, { kana: 'ス', romaji: 'su', group: 'basic' }, { kana: 'セ', romaji: 'se', group: 'basic' }, { kana: 'ソ', romaji: 'so', group: 'basic' },
+  { kana: 'タ', romaji: 'ta', group: 'basic' }, { kana: 'チ', romaji: 'chi', group: 'basic' }, { kana: 'ツ', romaji: 'tsu', group: 'basic' }, { kana: 'テ', romaji: 'te', group: 'basic' }, { kana: 'ト', romaji: 'to', group: 'basic' },
+  { kana: 'ナ', romaji: 'na', group: 'basic' }, { kana: 'ニ', romaji: 'ni', group: 'basic' }, { kana: 'ヌ', romaji: 'nu', group: 'basic' }, { kana: 'ネ', romaji: 'ne', group: 'basic' }, { kana: 'ノ', romaji: 'no', group: 'basic' },
+  { kana: 'ハ', romaji: 'ha', group: 'basic' }, { kana: 'ヒ', romaji: 'hi', group: 'basic' }, { kana: 'フ', romaji: 'fu', group: 'basic' }, { kana: 'ヘ', romaji: 'he', group: 'basic' }, { kana: 'ホ', romaji: 'ho', group: 'basic' },
+  { kana: 'マ', romaji: 'ma', group: 'basic' }, { kana: 'ミ', romaji: 'mi', group: 'basic' }, { kana: 'ム', romaji: 'mu', group: 'basic' }, { kana: 'メ', romaji: 'me', group: 'basic' }, { kana: 'モ', romaji: 'mo', group: 'basic' },
+  { kana: 'ヤ', romaji: 'ya', group: 'basic' }, { kana: 'ユ', romaji: 'yu', group: 'basic' }, { kana: 'ヨ', romaji: 'yo', group: 'basic' },
+  { kana: 'ラ', romaji: 'ra', group: 'basic' }, { kana: 'リ', romaji: 'ri', group: 'basic' }, { kana: 'ル', romaji: 'ru', group: 'basic' }, { kana: 'レ', romaji: 're', group: 'basic' }, { kana: 'ロ', romaji: 'ro', group: 'basic' },
+  { kana: 'ワ', romaji: 'wa', group: 'basic' }, { kana: 'ヲ', romaji: 'wo', group: 'basic' }, { kana: 'ン', romaji: 'n', group: 'basic' },
+  // Dakuten & Handakuten
+  { kana: 'ガ', romaji: 'ga', group: 'dakuten' }, { kana: 'ギ', romaji: 'gi', group: 'dakuten' }, { kana: 'グ', romaji: 'gu', group: 'dakuten' }, { kana: 'ゲ', romaji: 'ge', group: 'dakuten' }, { kana: 'ゴ', romaji: 'go', group: 'dakuten' },
+  { kana: 'ザ', romaji: 'za', group: 'dakuten' }, { kana: 'ジ', romaji: 'ji', group: 'dakuten' }, { kana: 'ズ', romaji: 'zu', group: 'dakuten' }, { kana: 'ゼ', romaji: 'ze', group: 'dakuten' }, { kana: 'ゾ', romaji: 'zo', group: 'dakuten' },
+  { kana: 'ダ', romaji: 'da', group: 'dakuten' }, { kana: 'ヂ', romaji: 'ji', group: 'dakuten' }, { kana: 'ヅ', romaji: 'zu', group: 'dakuten' }, { kana: 'デ', romaji: 'de', group: 'dakuten' }, { kana: 'ド', romaji: 'do', group: 'dakuten' },
+  { kana: 'バ', romaji: 'ba', group: 'dakuten' }, { kana: 'ビ', romaji: 'bi', group: 'dakuten' }, { kana: 'ブ', romaji: 'bu', group: 'dakuten' }, { kana: 'ベ', romaji: 'be', group: 'dakuten' }, { kana: 'ボ', romaji: 'bo', group: 'dakuten' },
+  { kana: 'パ', romaji: 'pa', group: 'dakuten' }, { kana: 'ピ', romaji: 'pi', group: 'dakuten' }, { kana: 'プ', romaji: 'pu', group: 'dakuten' }, { kana: 'ペ', romaji: 'pe', group: 'dakuten' }, { kana: 'ポ', romaji: 'po', group: 'dakuten' },
+  // Yoon
+  { kana: 'キャ', romaji: 'kya', group: 'yoon' }, { kana: 'キュ', romaji: 'kyu', group: 'yoon' }, { kana: 'キョ', romaji: 'kyo', group: 'yoon' },
+  { kana: 'シャ', romaji: 'sha', group: 'yoon' }, { kana: 'シュ', romaji: 'shu', group: 'yoon' }, { kana: 'ショ', romaji: 'sho', group: 'yoon' },
+  { kana: 'チャ', romaji: 'cha', group: 'yoon' }, { kana: 'チュ', romaji: 'chu', group: 'yoon' }, { kana: 'チョ', romaji: 'cho', group: 'yoon' },
+  { kana: 'ニャ', romaji: 'nya', group: 'yoon' }, { kana: 'ニュ', romaji: 'nyu', group: 'yoon' }, { kana: 'ニョ', romaji: 'nyo', group: 'yoon' },
+  { kana: 'ヒャ', romaji: 'hya', group: 'yoon' }, { kana: 'ヒュ', romaji: 'hyu', group: 'yoon' }, { kana: 'ヒョ', romaji: 'hyo', group: 'yoon' },
+  { kana: 'ミャ', romaji: 'mya', group: 'yoon' }, { kana: 'ミュ', romaji: 'myu', group: 'yoon' }, { kana: 'ミョ', romaji: 'myo', group: 'yoon' },
+  { kana: 'リャ', romaji: 'rya', group: 'yoon' }, { kana: 'リュ', romaji: 'ryu', group: 'yoon' }, { kana: 'リョ', romaji: 'ryo', group: 'yoon' },
+  { kana: 'ギャ', romaji: 'gya', group: 'yoon' }, { kana: 'ギュ', romaji: 'gyu', group: 'yoon' }, { kana: 'ギョ', romaji: 'gyo', group: 'yoon' },
+  { kana: 'ジャ', romaji: 'ja', group: 'yoon' }, { kana: 'ジュ', romaji: 'ju', group: 'yoon' }, { kana: 'ジョ', romaji: 'jo', group: 'yoon' },
+  { kana: 'ビャ', romaji: 'bya', group: 'yoon' }, { kana: 'ビュ', romaji: 'byu', group: 'yoon' }, { kana: 'ビョ', romaji: 'byo', group: 'yoon' },
+  { kana: 'ピャ', romaji: 'pya', group: 'yoon' }, { kana: 'ピュ', romaji: 'pyu', group: 'yoon' }, { kana: 'ピョ', romaji: 'pyo', group: 'yoon' },
+];

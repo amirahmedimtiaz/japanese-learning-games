@@ -1,50 +1,34 @@
-# React + TypeScript + Vite
+# Kana Quest
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Japanese learning app built with React, TypeScript, and Vite. Practice hiragana, katakana, vocabulary, and common sentences with a spaced-repetition learning system.
 
-Currently, two official plugins are available:
+## Getting Started
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
-
-- Configure the top-level `parserOptions` property like this:
-
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+```bash
+git clone https://github.com/amirahmedimtiaz/japanese-learning-games.git
+cd japanese-learning-games
+npm install
+npm run dev
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+Open the URL shown in your terminal (default `http://localhost:5173`).
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
+## Features
 
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
-```
+- **Kana** — Learn hiragana and katakana with multiple-choice quizzes
+- **Vocabulary** — Hiragana and katakana words with a two-step flow (reading then meaning)
+- **Vocabulary Tests** — Test yourself only on words you've already practiced
+- **Sentences** — Common Japanese sentences with word-level display and automatic vocabulary sync
+- **Stats** — Track progress per item with accuracy, streak, and memorization estimates
+- **Reference** — Browseable kana chart grouped by basic, dakuten, and yōon sounds
+- **Spaced Repetition** — Built-in SM-2 inspired algorithm that prioritizes items due for review
+- **Audio** — Browser speech synthesis for Japanese pronunciation
+
+## Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start dev server with HMR |
+| `npm run build` | Type-check and build for production |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
